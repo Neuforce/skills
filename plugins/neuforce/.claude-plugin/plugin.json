@@ -1,0 +1,22 @@
+{
+  "name": "neuforce",
+  "version": "1.0.0",
+  "description": "Build a software product with AI agents the Neuforce way: onboarding, grilling, specs, tickets, test-first implementation and handoffs, tracked in Studio.",
+  "author": {
+    "name": "Neuforce",
+    "email": "hi@neuforce.ai"
+  },
+  "homepage": "https://github.com/Neuforce/skills",
+  "repository": "https://github.com/Neuforce/skills",
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "onboarding",
+    "specs",
+    "tdd",
+    "studio",
+    "claude-code",
+    "codex",
+    "cursor"
+  ]
+}

@@ -1,0 +1,25 @@
+name: A skill did the wrong thing
+description: The agent followed a skill and the result was wrong, missing or unsafe.
+labels: [skill]
+body:
+  - type: input
+    id: skill
+    attributes:
+      label: Skill
+      placeholder: grilling
+    validations:
+      required: true
+  - type: input
+    id: harness
+    attributes:
+      label: Harness and version
+      placeholder: Claude Code 2.1.316
+    validations:
+      required: true
+  - type: textarea
+    id: case
+    attributes:
+      label: What happened
+      description: What you asked, what the agent did, and what it should have done. Remove anything private.
+    validations:
+      required: true

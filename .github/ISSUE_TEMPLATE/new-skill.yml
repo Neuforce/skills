@@ -1,0 +1,17 @@
+name: Propose a skill or a change
+description: A new skill, or a change in how an existing one behaves.
+labels: [proposal]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: The problem
+      description: The moment it fails today and what people do instead.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What the skill would do
+    validations:
+      required: true

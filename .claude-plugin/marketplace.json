@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "neuforce",
+  "description": "Neuforce's agent skills for building software products: from the founders' onboarding to a tested change, tracked in Studio.",
+  "owner": {
+    "name": "Neuforce",
+    "email": "hi@neuforce.ai"
+  },
+  "plugins": [
+    {
+      "name": "neuforce",
+      "description": "Build a software product with AI agents the Neuforce way: onboarding, grilling, specs, tickets, test-first implementation and handoffs, tracked in Studio.",
+      "source": "./plugins/neuforce",
+      "category": "productivity"
+    }
+  ]
+}
