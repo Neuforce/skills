@@ -22,6 +22,7 @@ jobs:
       - run: npm install -g @anthropic-ai/claude-code@2.1.316
       - run: claude plugin validate .
       - run: claude plugin validate plugins/neuforce
+      - run: python3 -m pip install --quiet pyyaml==6.0.2
       - run: bin/check-public
         env:
           PRIVATE_TERMS: ${{ secrets.PRIVATE_TERMS }}
