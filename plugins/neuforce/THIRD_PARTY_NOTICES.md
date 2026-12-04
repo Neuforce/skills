@@ -15,7 +15,7 @@
 | `skills/implement/SKILL.md` | `skills/engineering/implement/SKILL.md` | Condensed; works from a Studio task and reports on it |
 | `skills/tdd/SKILL.md` | `skills/engineering/tdd/SKILL.md` | Condensed; reads glossary and decisions from AGENTS.md; seams may come from the spec |
 | `skills/tdd/tests.md` | `skills/engineering/tdd/tests.md` | Unchanged |
-| `skills/tdd/mocking.md` | `skills/engineering/tdd/mocking.md` | Unchanged |
+| `skills/tdd/mocking.md` | `skills/engineering/tdd/mocking.md` | An example reads a placeholder key instead of an environment variable |
 | `skills/retro/SKILL.md` | `skills/engineering/retro/SKILL.md` | Condensed; drops the reference section and No-ops category; adds a process category; applies approved changes |
 | `skills/handoff/SKILL.md` | `skills/productivity/handoff/SKILL.md` | Condensed; posts to the Studio task |
 

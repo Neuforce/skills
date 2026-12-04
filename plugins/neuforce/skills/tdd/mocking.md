@@ -1,4 +1,4 @@
-<!-- Copied unchanged from mattpocock/skills, Copyright (c) 2026 Matt Pocock, MIT License: https://github.com/mattpocock/skills/blob/main/LICENSE. Changes are listed in THIRD_PARTY_NOTICES.md at the root of the neuforce plugin. -->
+<!-- Adapted from mattpocock/skills, Copyright (c) 2026 Matt Pocock, MIT License: https://github.com/mattpocock/skills/blob/main/LICENSE. Changes are listed in THIRD_PARTY_NOTICES.md at the root of the neuforce plugin. -->
 
 # When to Mock
 
@@ -31,7 +31,7 @@ function processPayment(order, paymentClient) {
 
 // Hard to mock
 function processPayment(order) {
-  const client = new StripeClient(process.env.STRIPE_KEY);
+  const client = new StripeClient("YOUR_API_KEY");
   return client.charge(order.total);
 }
 ```
