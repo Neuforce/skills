@@ -1,6 +1,6 @@
 {
   "name": "neuforce",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Build a software product with AI agents the Neuforce way: onboarding, grilling, specs, tickets, test-first implementation and handoffs, tracked in Studio.",
   "author": {
     "name": "Neuforce",

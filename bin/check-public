@@ -31,5 +31,21 @@ else
   echo "! no private terms loaded (set PRIVATE_TERMS or create .private-terms)"
 fi
 
+hits=$(python3 - <<'PY'
+import glob, sys
+try:
+    import yaml
+except ImportError:
+    print("PyYAML missing: pip install pyyaml"); sys.exit()
+for f in sorted(glob.glob("plugins/*/skills/*/SKILL.md")):
+    try:
+        d = yaml.safe_load(open(f).read().split("---")[1])
+        assert isinstance(d, dict) and d.get("name") and d.get("description")
+    except Exception:
+        print(f)
+PY
+)
+[ -n "$hits" ] && report "skill frontmatter is not strict YAML with name and description (other installers skip it)" "$hits"
+
 [ "$fail" -eq 0 ] && echo "✓ check-public OK"
 exit "$fail"

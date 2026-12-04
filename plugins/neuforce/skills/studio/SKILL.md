@@ -1,6 +1,6 @@
 ---
 name: studio
-description: How Neuforce uses Studio as the one place for work: workspaces, workstreams and their stages, requests and tasks, capabilities, milestones as bets, comments as the record, and the MCP tools by name. Use before reading or writing anything in Studio, or when someone asks where something lives.
+description: "How Neuforce uses Studio as the one place for work: workspaces, workstreams and their stages, requests and tasks, capabilities, milestones as bets, comments as the record, and the MCP tools by name. Use before reading or writing anything in Studio, or when someone asks where something lives."
 ---
 
 Studio is where the work is, for people and agents alike, whatever harness each one uses. Nothing is decided in a chat that is not written on the task; a task's conversation is its record. Studio speaks MCP (`https://studio.neuforce.ai/mcp`) and REST; the browser, the API and MCP do the same things.
